@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "@huggingface/inference": "^4.13.0",
+    "@xenova/transformers": "^2.17.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.2",
+    "image-size": "^2.0.2",
+    "multer": "^2.0.2",
+    "openai": "^6.7.0",
+    "pdf-image": "^2.0.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.4",
+    "tesseract.js": "^6.0.1"
+  },
+  "name": "pdf_ocr",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

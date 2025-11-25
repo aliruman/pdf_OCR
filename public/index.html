@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lease Pages Viewer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .page {
+      background: white;
+      margin-bottom: 2rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .page h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    pre {
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #e9ecef;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Lease Pages Viewer</h1>
+<div id="pagesContainer"></div>
+
+<script>
+  // ⬇️ You can paste your response here when available
+  const data = {
+    "totalPages": 3,
+    "pages": [
+        {
+            "pageNumber": 1,
+            "originalText": "EmploymentContractTemplate EmploymentContract Thiscontract,datedonthe____dayof______________intheyear20____,ismadebetween [companyname]and[employeename]of[city,state].Thisdocumentconstitutesan employmentagreementbetweenthesetwopartiesandisgovernedbythelawsof[stateor district]. WHEREAStheEmployerdesirestoretaintheservicesoftheEmployee,andtheEmployee desirestorendersuchservices,thesetermsandconditionsaresetforth. INCONSIDERATIONofthismutualunderstanding,thepartiesagreetothefollowingtermsand conditions: 1.Employment TheEmployeeagreesthatheorshewillfaithfullyandtothebestoftheirabilitycarryoutthe dutiesandresponsibilitiescommunicatedtothembytheEmployer.TheEmployeeshallcomply withallcompanypolicies,rulesandproceduresatalltimes. 2.Position Asa[jobtitle],itisthedutyoftheEmployeetoperformallessentialjobfunctionsandduties. Fromtimetotime,theEmployermayalsoaddotherdutieswithinthereasonablescopeofthe Employee’swork. 3.Compensation Ascompensationfortheservicesprovided,theEmployeeshallbepaidawageof$___________ [perhour/perannum]andwillbesubjecttoa(n)[quarterly/annual]performancereview.All paymentsshallbesubjecttomandatoryemploymentdeductions(State&FederalTaxes,Social Security,Medicare). 4.Benefits TheEmployeehastherighttoparticipateinanybenefitsplansofferedbytheEmployer.The employercurrentlyoffers[listbenefits,ifany].Accesstothesebenefitswillonlybepossible aftertheprobationaryperiodhaspassed. 5.ProbationaryPeriod Itisunderstoodthatthefirst[timeframe]ofemploymentconstitutesaprobationaryperiod. Duringthistime,theEmployeeisnoteligibleforpaidtimeofforotherbenefits.Duringthis time,theEmployeralsoexercisestherighttoterminateemploymentatanytimewithout advancednotice. 6.PaidTimeOff Followingtheprobationaryperiod,theEmployeeshallbeeligibleforthefollowingpaidtime off: ●[lengthoftimeforvacation] ●[lengthoftimeforsick/personaldays] ●Bereavementleavemaybegrantedifnecessary. Theemployerreservestherighttomodifyanypaidtimeoffpolicies. 7.Termination Itistheintentionofbothpartiestoformalongandmutuallyprofitablerelationship.However, thisrelationshipmaybeterminatedbyeitherpartyatanytimeprovided[lengthoftime] writtennoticeisdeliveredtotheotherparty. TheEmployeeagreestoreturnanyEmployerpropertyupontermination. 8.Non-CompetitionandConfidentiality AsanEmployee,youwillhaveaccesstoconfidentialinformationthatisthepropertyofthe Employer.YouarenotpermittedtodisclosethisinformationoutsideoftheCompany. DuringyourtimeofEmploymentwiththeEmployer,youmaynotengageinanyworkfor anotherEmployerthatisrelatedtoorincompetitionwiththeCompany.Youwillfullydisclose toyourEmployeranyotherEmploymentrelationshipsthatyouhaveandyouwillbepermitted toseekotheremploymentprovidedthat(a.)itdoesnotdetractfromyourabilitytofulfillyour duties,and(b.)youarenotassistinganotherorganizationincompetingwiththeemployer. Itisfurtheracknowledgedthatuponterminationofyouremployment,youwillnotsolicit businessfromanyoftheEmployer’sclientsforaperiodofatleast[timeframe]. 9.Entirety Thiscontractrepresentstheentireagreementbetweenthetwopartiesandsupersedesany previouswrittenororalagreement.Thisagreementmaybemodifiedatanytime,providedthe writtenconsentofboththeEmployerandtheEmployee. 10.LegalAuthorization TheEmployeeagreethatheorsheisfullyauthorizedtoworkin[countryname]andcan provideproofofthiswithlegaldocumentation.Thisdocumentationwillbeobtainedbythe Employerforlegalrecords. 11.Severability Thepartiesagreethatifanyportionofthiscontractisfoundtobevoidorunenforceable,it shallbestruckfromtherecordandtheremainingprovisionswillretaintheirfullforceand effect. 12.Jurisdiction Thiscontractshallbegoverned,interpreted,andconstruedinaccordancewiththelawsof [state,provinceorterritory]. Inwitnessandagreementwhereof,theEmployerhasexecutedthiscontractwithdue processthroughtheauthorizationofofficialcompanyagentsandwiththeconsentofthe Employee,givenhereinwriting. ______________________________________________________________ EmployeeSignatureDate ______________________________________________________________ CompanyOfficialSignatureDate\n\nEmployment Contract Template\n\nEmployment Contract\nThis contract, dated on the day of in the year 20, is made between\n[company name] and [employee name] of [city, state]. This document constitutes an\nemployment agreement between these two parties and is governed by the laws of [state or\ndistrict].\nWHEREAS the Employer desires to retain the services of the Employee, and the Employee\ndesires to render such services, these terms and conditions are set forth.\nIN CONSIDERATION of this mutual understanding, the parties agree to the following terms and\nconditions:\n\n1. Employment\nThe Employee agrees that he or she will faithfully and to the best of their ability carry out the\nduties and responsibilities communicated to them by the Employer. The Employee shall comply\nwith all company policies, rules and procedures at all times.\n\n2. Position\nAs a [job title], it is the duty of the Employee to perform all essential job functions and duties.\nFrom time to time, the Employer may also add other duties within the reasonable scope of the\nEmployee’s work.\n\n3. Compensation\nAs compensation for the services provided, the Employee shall be paid a wage of $\n[per hour/per annum] and will be subject to a(n) [quarterly/annual] performance review. All\npayments shall be subject to mandatory employment deductions (State & Federal Taxes, Social\nSecurity, Medicare).\n\n4. Benefits\nThe Employee has the right to participate in any benefits plans offered by the Employer. The\nemployer currently offers [list benefits, if any]. Access to these benefits will only be possible\nafter the probationary period has passed.\n\n5. Probationary Period",
+            "simplifiedText": "```json\n[\n  {\n    \"section\": \"1. Employment\",\n    \"summary\": \"Employee covenants to faithfully perform duties and comply with all company policies, rules, and procedures.\"\n  },\n  {\n    \"section\": \"2. Position\",\n    \"summary\": \"Employee agrees to perform all essential job functions; Employer may add additional duties within reasonable scope.\"\n  },\n  {\n    \"section\": \"3. Compensation\",\n    \"summary\": \"Employee shall receive a wage of $______ (per hour/per annum) and is subject to mandatory deductions (State & Federal Taxes, Social Security, Medicare).\"\n  },\n  {\n    \"section\": \"4. Benefits\",\n    \"summary\": \"Employee has the right to participate in any benefits plans offered, but access is limited to after the probationary period.\"\n  },\n  {\n    \"section\": \"5. Probationary Period\",\n    \"summary\": \"First ______ of employment is a probationary period during which Employee is not eligible for paid time off or other benefits, and Employer may terminate employment without advance notice.\"\n  },\n  {\n    \"section\": \"6. Paid Time Off\",\n    \"summary\": \"After probation, Employee becomes eligible for specified paid time off; Employer reserves the right to modify any paid time off policies.\"\n  },\n  {\n    \"section\": \"7. Termination\",\n    \"summary\": \"Either party may terminate employment at any time with ______ written notice; Employee must return all Employer property upon termination.\"\n  },\n  {\n    \"section\": \"8. Non‑Competition and Confidentiality\",\n    \"summary\": \"Employee covenants not to disclose confidential information, not to engage in competing work, and not to solicit Employer clients for ______ after termination.\"\n  },\n  {\n    \"section\": \"9. Entirety\",\n    \"summary\": \"This contract constitutes the entire agreement; modifications require written consent of both parties.\"\n  },\n  {\n    \"section\": \"10. Legal Authorization\",\n    \"summary\": \"Employee warrants full authorization to work in ______ and will provide proof; Employer will obtain documentation.\"\n  },\n  {\n    \"section\": \"11. Severability\",\n    \"summary\": \"If any provision is void or unenforceable, it is severed and the remaining provisions remain in full force.\"\n  },\n  {\n    \"section\": \"12. Jurisdiction\",\n    \"summary\": \"Contract is governed, interpreted, and construed under the laws of ______.\"\n  }\n]\n```"
+        },
+        {
+            "pageNumber": 2,
+            "originalText": "It is understood that the first [time frame] of employment constitutes a probationary period.\nDuring this time, the Employee is not eligible for paid time off or other benefits. During this\ntime, the Employer also exercises the right to terminate employment at any time without\nadvanced notice.\n\n6. Paid Time Off\nFollowing the probationary period, the Employee shall be eligible for the following paid time\noff:\n\n® [length of time for vacation]\n\n® [length of time for sick/personal days]\n\ne Bereavement leave may be granted if necessary.\nThe employer reserves the right to modify any paid time off policies.\n\n7. Termination\nIt is the intention of both parties to form a long and mutually profitable relationship. However,\nthis relationship may be terminated by either party at any time provided [length of time]\nwritten notice is delivered to the other party.\nThe Employee agrees to return any Employer property upon termination.\n\n8. Non-Competition and Confidentiality\nAs an Employee, you will have access to confidential information that is the property of the\nEmployer. You are not permitted to disclose this information outside of the Company.\nDuring your time of Employment with the Employer, you may not engage in any work for\nanother Employer that is related to or in competition with the Company. You will fully disclose\nto your Employer any other Employment relationships that you have and you will be permitted\nto seek other employment provided that (a.) it does not detract from your ability to fulfill your\nduties, and (b.) you are not assisting another organization in competing with the employer.\nIt is further acknowledged that upon termination of your employment, you will not solicit\nbusiness from any of the Employer's clients for a period of at least [time frame].\n\n9. Entirety\nThis contract represents the entire agreement between the two parties and supersedes any\nprevious written or oral agreement. This agreement may be modified at any time, provided the\nwritten consent of both the Employer and the Employee.\n\n10. Legal Authorization\nThe Employee agree that he or she is fully authorized to work in [country name] and can\nprovide proof of this with legal documentation. This documentation will be obtained by the\nEmployer for legal records.",
+            "simplifiedText": "```json\n[\n  {\n    \"section\": \"Probationary Period\",\n    \"summary\": \"Employee is not eligible for paid time off or benefits during the probationary period; Employer may terminate employment at any time without notice.\"\n  },\n  {\n    \"section\": \"6 Paid Time Off\",\n    \"summary\": \"After probation, Employee becomes eligible for specified vacation, sick/personal days, and bereavement leave; Employer reserves the right to modify PTO policies.\"\n  },\n  {\n    \"section\": \"7 Termination\",\n    \"summary\": \"Either party may terminate the relationship at any time with written notice of a specified duration; Employee must return all Employer property upon termination.\"\n  },\n  {\n    \"section\": \"8 Non-Competition and Confidentiality\",\n    \"summary\": \"Employee must not disclose confidential information, cannot engage in competing work during employment, must disclose other employment, and cannot solicit Employer clients for a specified period after termination.\"\n  },\n  {\n    \"section\": \"9 Entirety\",\n    \"summary\": \"This contract supersedes all prior agreements; modifications require written consent from both parties.\"\n  },\n  {\n    \"section\": \"10 Legal Authorization\",\n    \"summary\": \"Employee must prove authorized to work in the specified country and provide documentation; Employer will retain this documentation for records.\"\n  }\n]\n```"
+        },
+        {
+            "pageNumber": 3,
+            "originalText": "11. Severability\nThe parties agree that if any portion of this contract is found to be void or unenforceable, it\nshall be struck from the record and the remaining provisions will retain their full force and\neffect.\n\n12. Jurisdiction\nThis contract shall be governed, interpreted, and construed in accordance with the laws of\n[state, province or territory].\n\nIn witness and agreement whereof, the Employer has executed this contract with due\n\nprocess through the authorization of official company agents and with the consent of the\n\nEmployee, given here in writing.\n\nEmployee Signature Date\n\nCompany Official Signature Date",
+            "simplifiedText": "```json\n[\n  {\n    \"section\": \"11\",\n    \"summary\": \"Both parties agree that if any portion of the contract is found void or unenforceable, it will be struck from the record, and the remaining provisions will retain full force and effect.\"\n  },\n  {\n    \"section\": \"12\",\n    \"summary\": \"The contract is governed, interpreted, and construed in accordance with the laws of the specified state, province, or territory.\"\n  }\n]\n```"
+        }
+    ]
+};
+
+  // --- Utility to safely parse JSON ---
+  function tryParseJSON(text) {
+    try {
+      return JSON.parse(text);
+    } catch {
+      return null;
+    }
+  }
+
+  // --- Render any type of simplifiedText ---
+  function renderContent(content) {
+    if (!content || content.trim() === "" || content.trim() === "[]") {
+      return "<p><em>No simplified data available.</em></p>";
+    }
+
+    // If Markdown-style table
+    if (content.includes("|") && content.includes("\n")) {
+      return renderTableFromMarkdown(content);
+    }
+
+    // Try parsing as JSON
+    const parsed = tryParseJSON(content);
+    if (parsed) {
+      if (Array.isArray(parsed)) {
+        if (parsed.length === 0) return "<p><em>No structured items found.</em></p>";
+        return renderJSONTable(parsed);
+      } else if (typeof parsed === "object") {
+        return renderJSONTable([parsed]);
+      }
+    }
+
+    // Otherwise, show as plain text
+    return `<pre>${content}</pre>`;
+  }
+
+  // --- Render Markdown table if provided ---
+  function renderTableFromMarkdown(mdText) {
+    const lines = mdText.split("\n").filter(l => l.trim().startsWith("|"));
+    if (lines.length < 2) return `<pre>${mdText}</pre>`; // fallback
+
+    const headers = lines[0].split("|").map(h => h.trim()).filter(Boolean);
+    const rows = lines.slice(2).map(line =>
+      line.split("|").map(cell => cell.trim()).filter(Boolean)
+    );
+
+    let html = "<table><thead><tr>";
+    headers.forEach(h => html += `<th>${h}</th>`);
+    html += "</tr></thead><tbody>";
+
+    rows.forEach(row => {
+      html += "<tr>";
+      row.forEach(cell => html += `<td>${cell}</td>`);
+      html += "</tr>";
+    });
+
+    html += "</tbody></table>";
+    return html;
+  }
+
+  // --- Render JSON array of objects into a table ---
+  function renderJSONTable(dataArray) {
+    if (dataArray.length === 0) return "<p><em>No data found.</em></p>";
+
+    // Collect all keys across objects
+    const allKeys = Array.from(
+      new Set(dataArray.flatMap(obj => Object.keys(obj)))
+    );
+
+    let html = "<table><thead><tr>";
+    allKeys.forEach(k => html += `<th>${k}</th>`);
+    html += "</tr></thead><tbody>";
+
+    dataArray.forEach(obj => {
+      html += "<tr>";
+      allKeys.forEach(k => {
+        let val = obj[k];
+        if (typeof val === "object") val = JSON.stringify(val);
+        html += `<td>${val ?? ""}</td>`;
+      });
+      html += "</tr>";
+    });
+
+    html += "</tbody></table>";
+    return html;
+  }
+
+  // --- Render everything ---
+  const container = document.getElementById("pagesContainer");
+
+  if (!data.pages || data.pages.length === 0) {
+    container.innerHTML = "<p><em>No data loaded. Paste your JSON into the script.</em></p>";
+  } else {
+    data.pages.forEach(page => {
+      const div = document.createElement("div");
+      div.className = "page";
+      div.innerHTML = `
+        <h2>Page ${page.pageNumber}</h2>
+        <h3>Original Text</h3>
+        <pre>${page.originalText || "<em>No original text</em>"}</pre>
+        <h3>Simplified Extract</h3>
+        ${renderContent(page.simplifiedText || "")}
+      `;
+      container.appendChild(div);
+    });
+  }
+</script>
+
+</body>
+</html>
